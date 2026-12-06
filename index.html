@@ -1,0 +1,949 @@
+
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+
+<head>
+    <!-- BASIC CONFIGURATION -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07111f">
+
+    <!-- WEBSITE INFORMATION -->
+    <title>Mu'adz Al-Ghifari | Personal Website</title>
+
+    <meta
+        name="description"
+        content="Personal website of Mu'adz Al-Ghifari. Exploring ideas, building possibilities."
+    >
+
+    <meta name="author" content="Mu'adz Al-Ghifari">
+    <meta name="robots" content="index, follow">
+
+    <!-- SOCIAL MEDIA PREVIEW -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mu'adz Al-Ghifari">
+    <meta
+        property="og:description"
+        content="Exploring ideas, building possibilities."
+    >
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- MAIN STYLESHEET -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="js/main.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/animations.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ACCESSIBILITY: SKIP NAVIGATION -->
+    <a href="#main-content" class="skip-link">
+        Lewati ke konten utama
+    </a>
+
+
+    <!-- BACKGROUND DECORATION -->
+    <div class="background-effects" aria-hidden="true">
+        <div class="background-grid"></div>
+        <div class="background-glow background-glow--one"></div>
+        <div class="background-glow background-glow--two"></div>
+    </div>
+
+
+    <!-- ========================================
+         HEADER & NAVIGATION
+    ========================================= -->
+    <header class="site-header" id="site-header">
+
+        <div class="container">
+
+            <nav class="navbar" aria-label="Navigasi utama">
+
+                <!-- BRAND -->
+                <a href="#home" class="brand" aria-label="Mu'adz - Beranda">
+                    <span class="brand__symbol">M</span>
+                    <span class="brand__name">
+                        MU'ADZ<span class="accent">.</span>
+                    </span>
+                </a>
+
+
+                <!-- MOBILE MENU BUTTON -->
+                <button
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    type="button"
+                    aria-label="Buka menu navigasi"
+                    aria-controls="primary-navigation"
+                    aria-expanded="false"
+                >
+                    <span class="menu-toggle__line"></span>
+                    <span class="menu-toggle__line"></span>
+                    <span class="menu-toggle__line"></span>
+                </button>
+
+
+                <!-- NAVIGATION LINKS -->
+                <ul class="nav-menu" id="primary-navigation">
+
+                    <li class="nav-menu__item">
+                        <a href="#home" class="nav-link active">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-menu__item">
+                        <a href="#about" class="nav-link">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-menu__item">
+                        <a href="#profile" class="nav-link">
+                            Profile
+                        </a>
+                    </li>
+
+                    <li class="nav-menu__item">
+                        <a href="#skills" class="nav-link">
+                            Skills
+                        </a>
+                    </li>
+
+                    <li class="nav-menu__item">
+                        <a href="#portfolio" class="nav-link">
+                            Portfolio
+                        </a>
+                    </li>
+
+                    <li class="nav-menu__item">
+                        <a href="#journey" class="nav-link">
+                            Journey
+                        </a>
+                    </li>
+
+                    <li class="nav-menu__item">
+                        <a href="#contact" class="nav-link">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+
+                <!-- THEME TOGGLE -->
+                <button
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Ganti tema tampilan"
+                    aria-pressed="false"
+                >
+                    <span class="theme-toggle__icon" aria-hidden="true">
+                        ◐
+                    </span>
+                </button>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ========================================
+         MAIN CONTENT
+    ========================================= -->
+    <main id="main-content">
+
+
+        <!-- ====================================
+             SECTION 01: HOME / HERO
+        ===================================== -->
+        <section class="hero section" id="home">
+
+            <div class="container">
+
+                <div class="hero__layout">
+
+                    <!-- HERO TEXT -->
+                    <div class="hero__content" data-reveal>
+
+                        <div class="hero__eyebrow">
+                            <span class="status-indicator"></span>
+                            <span>WELCOME TO MY DIGITAL SPACE</span>
+                        </div>
+
+                        <p class="hero__pretitle">
+                            Hello, I'm
+                        </p>
+
+                        <h1 class="hero__title">
+                            Mu'adz
+                            <span class="hero__title-accent">
+                                Al-Ghifari.
+                            </span>
+                        </h1>
+
+                        <h2 class="hero__subtitle">
+                            Exploring ideas,<br>
+                            building possibilities.
+                        </h2>
+
+                        <p class="hero__description">
+                            A personal space where creativity,
+                            technology, knowledge, and experiences
+                            come together.
+                        </p>
+
+
+                        <!-- HERO BUTTONS -->
+                        <div class="hero__actions">
+
+                            <a href="#about" class="button button--primary">
+                                Explore My World
+                                <span aria-hidden="true">↗</span>
+                            </a>
+
+                            <a href="#contact" class="button button--secondary">
+                                Get In Touch
+                            </a>
+
+                        </div>
+
+
+                        <!-- HERO SOCIAL LINKS -->
+                        <div class="hero__socials">
+
+                            <span class="hero__social-label">
+                                FIND ME ON
+                            </span>
+
+                            <a
+                                href="https://www.instagram.com/muadz_algifhari?lqvp=MWY2dHlxMGNucmlsbg=="
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Instagram Mu'adz"
+                            >
+                                Instagram
+                            </a>
+
+                            <span class="hero__social-divider">/</span>
+
+                            <a
+                                href="https://www.facebook.com/share/1ACBSQMfky/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Facebook Mu'adz"
+                            >
+                                Facebook
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- HERO VISUAL -->
+                    <div class="hero__visual" data-reveal>
+
+                        <div class="hero-visual__frame">
+
+                            <div class="hero-visual__corner hero-visual__corner--top"></div>
+
+                            <!-- PROFILE IMAGE PLACEHOLDER -->
+                            <div class="profile-visual" id="profile-visual">
+
+                                <div class="profile-visual__orb"></div>
+
+                                <div class="profile-visual__initial">
+                                    M
+                                </div>
+
+                                <div class="profile-visual__label">
+                                    <span>PERSONAL IDENTITY</span>
+                                    <strong>MU'ADZ</strong>
+                                </div>
+
+                            </div>
+
+                            <div class="hero-visual__corner hero-visual__corner--bottom"></div>
+
+                        </div>
+
+
+                        <div class="hero-visual__caption">
+                            <span>01 — DIGITAL IDENTITY</span>
+                            <span>EST. 2026</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SCROLL INDICATOR -->
+                <a href="#about" class="scroll-indicator">
+                    <span class="scroll-indicator__line"></span>
+                    <span>SCROLL TO EXPLORE</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             SECTION 02: ABOUT
+        ===================================== -->
+        <section class="about section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading" data-reveal>
+
+                    <span class="section-label">
+                        01 / ABOUT ME
+                    </span>
+
+                    <h2 class="section-title">
+                        Beyond the <span class="accent">ordinary.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="about__layout">
+
+                    <div class="about__intro" data-reveal>
+
+                        <p class="about__lead">
+                            I believe that every idea has
+                            the potential to become something meaningful.
+                        </p>
+
+                    </div>
+
+
+                    <div class="about__description" data-reveal>
+
+                        <p>
+                            I'm Mu'adz Al-Ghifari, an individual
+                            who enjoys learning, exploring new ideas,
+                            and discovering possibilities across
+                            different fields.
+                        </p>
+
+                        <p>
+                            My interests include creativity,
+                            photography, digital technology,
+                            and continuous personal development.
+                        </p>
+
+                        <p>
+                            This website is my digital space:
+                            a place to document my identity,
+                            interests, experiences, and journey.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ABOUT HIGHLIGHTS -->
+                <div class="about__highlights" data-reveal>
+
+                    <article class="highlight-card">
+                        <span class="highlight-card__number">01</span>
+                        <h3>Curiosity</h3>
+                        <p>Always exploring new perspectives.</p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <span class="highlight-card__number">02</span>
+                        <h3>Creativity</h3>
+                        <p>Turning ideas into meaningful work.</p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <span class="highlight-card__number">03</span>
+                        <h3>Growth</h3>
+                        <p>Learning through experience.</p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             SECTION 03: PROFILE
+        ===================================== -->
+        <section class="profile section" id="profile">
+
+            <div class="container">
+
+                <div class="section-heading" data-reveal>
+
+                    <span class="section-label">
+                        02 / PERSONAL PROFILE
+                    </span>
+
+                    <h2 class="section-title">
+                        The person behind <span class="accent">the screen.</span>
+                    </h2>
+
+                    <p class="section-description">
+                        A brief overview of my personal background.
+                    </p>
+
+                </div>
+
+
+                <div class="profile__grid">
+
+                    <article class="profile-card" data-reveal>
+                        <span class="profile-card__label">
+                            FULL NAME
+                        </span>
+                        <h3>Mu'adz Al-Ghifari</h3>
+                        <span class="profile-card__index">01</span>
+                    </article>
+
+
+                    <article class="profile-card" data-reveal>
+                        <span class="profile-card__label">
+                            EDUCATION
+                        </span>
+                        <h3>S1 Akuntansi</h3>
+                        <p>Universitas Terbuka</p>
+                        <span class="profile-card__index">02</span>
+                    </article>
+
+
+                    <article class="profile-card" data-reveal>
+                        <span class="profile-card__label">
+                            OCCUPATION
+                        </span>
+                        <h3>Massage Therapist</h3>
+                        <span class="profile-card__index">03</span>
+                    </article>
+
+
+                    <article class="profile-card" data-reveal>
+                        <span class="profile-card__label">
+                            PERSONAL MOTTO
+                        </span>
+                        <h3>Keep Exploring.</h3>
+                        <span class="profile-card__index">04</span>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             SECTION 04: SKILLS & INTERESTS
+        ===================================== -->
+        <section class="skills section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading" data-reveal>
+
+                    <span class="section-label">
+                        03 / CAPABILITIES
+                    </span>
+
+                    <h2 class="section-title">
+                        Skills & <span class="accent">Interests.</span>
+                    </h2>
+
+                    <p class="section-description">
+                        Fields I enjoy learning, practicing,
+                        and exploring.
+                    </p>
+
+                </div>
+
+
+                <div class="skills__grid">
+
+                    <article class="skill-card" data-reveal>
+
+                        <div class="skill-card__icon" aria-hidden="true">
+                            ◈
+                        </div>
+
+                        <span class="skill-card__number">01</span>
+
+                        <h3>Photography</h3>
+
+                        <p>
+                            Capturing moments through
+                            visual storytelling.
+                        </p>
+
+                    </article>
+
+
+                    <article class="skill-card" data-reveal>
+
+                        <div class="skill-card__icon" aria-hidden="true">
+                            ▷
+                        </div>
+
+                        <span class="skill-card__number">02</span>
+
+                        <h3>Video Editing</h3>
+
+                        <p>
+                            Exploring motion, visual effects,
+                            and creative editing.
+                        </p>
+
+                    </article>
+
+
+                    <article class="skill-card" data-reveal>
+
+                        <div class="skill-card__icon" aria-hidden="true">
+                            ⌘
+                        </div>
+
+                        <span class="skill-card__number">03</span>
+
+                        <h3>Technology</h3>
+
+                        <p>
+                            Learning about digital tools,
+                            technology, and the web.
+                        </p>
+
+                    </article>
+
+
+                    <article class="skill-card" data-reveal>
+
+                        <div class="skill-card__icon" aria-hidden="true">
+                            ✳
+                        </div>
+
+                        <span class="skill-card__number">04</span>
+
+                        <h3>Creative Writing</h3>
+
+                        <p>
+                            Developing ideas through
+                            words and storytelling.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             SECTION 05: PORTFOLIO
+        ===================================== -->
+        <section class="portfolio section" id="portfolio">
+
+            <div class="container">
+
+                <div class="section-heading" data-reveal>
+
+                    <span class="section-label">
+                        04 / SELECTED WORKS
+                    </span>
+
+                    <h2 class="section-title">
+                        Creative <span class="accent">Archive.</span>
+                    </h2>
+
+                    <p class="section-description">
+                        A collection of projects, experiments,
+                        and creative works.
+                    </p>
+
+                </div>
+
+
+                <div class="portfolio__grid">
+
+                    <!-- PORTFOLIO ITEM 01 -->
+                    <article class="portfolio-card" data-reveal>
+
+                        <div class="portfolio-card__visual portfolio-card__visual--one">
+                            <span class="portfolio-card__placeholder">
+                                PROJECT 01
+                            </span>
+                        </div>
+
+                        <div class="portfolio-card__content">
+
+                            <div class="portfolio-card__meta">
+                                <span>VISUAL ART</span>
+                                <span>01</span>
+                            </div>
+
+                            <h3>Photography</h3>
+
+                            <p>
+                                A collection of photography
+                                and visual moments.
+                            </p>
+
+                            <span class="portfolio-card__status">
+                                PROJECTS COMING SOON
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PORTFOLIO ITEM 02 -->
+                    <article class="portfolio-card" data-reveal>
+
+                        <div class="portfolio-card__visual portfolio-card__visual--two">
+                            <span class="portfolio-card__placeholder">
+                                PROJECT 02
+                            </span>
+                        </div>
+
+                        <div class="portfolio-card__content">
+
+                            <div class="portfolio-card__meta">
+                                <span>CREATIVE MEDIA</span>
+                                <span>02</span>
+                            </div>
+
+                            <h3>Video Editing</h3>
+
+                            <p>
+                                Creative motion, transitions,
+                                and visual experiments.
+                            </p>
+
+                            <span class="portfolio-card__status">
+                                PROJECTS COMING SOON
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PORTFOLIO ITEM 03 -->
+                    <article class="portfolio-card" data-reveal>
+
+                        <div class="portfolio-card__visual portfolio-card__visual--three">
+                            <span class="portfolio-card__placeholder">
+                                PROJECT 03
+                            </span>
+                        </div>
+
+                        <div class="portfolio-card__content">
+
+                            <div class="portfolio-card__meta">
+                                <span>DIGITAL WORLD</span>
+                                <span>03</span>
+                            </div>
+
+                            <h3>Digital Experiments</h3>
+
+                            <p>
+                                Personal explorations in
+                                web and digital technology.
+                            </p>
+
+                            <span class="portfolio-card__status">
+                                PROJECTS COMING SOON
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             SECTION 06: JOURNEY
+        ===================================== -->
+        <section class="journey section" id="journey">
+
+            <div class="container">
+
+                <div class="section-heading" data-reveal>
+
+                    <span class="section-label">
+                        05 / MY JOURNEY
+                    </span>
+
+                    <h2 class="section-title">
+                        Always <span class="accent">evolving.</span>
+                    </h2>
+
+                    <p class="section-description">
+                        Every experience is part of the process.
+                    </p>
+
+                </div>
+
+
+                <div class="timeline">
+
+                    <article class="timeline-item" data-reveal>
+
+                        <div class="timeline-item__marker">
+                            01
+                        </div>
+
+                        <div class="timeline-item__content">
+
+                            <span class="timeline-item__category">
+                                EDUCATION
+                            </span>
+
+                            <h3>Academic Journey</h3>
+
+                            <p>
+                                Studying Accounting at
+                                Universitas Terbuka.
+                            </p>
+
+                            <span class="timeline-item__date">
+                                CURRENT
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="timeline-item" data-reveal>
+
+                        <div class="timeline-item__marker">
+                            02
+                        </div>
+
+                        <div class="timeline-item__content">
+
+                            <span class="timeline-item__category">
+                                PROFESSIONAL EXPERIENCE
+                            </span>
+
+                            <h3>Working Experience</h3>
+
+                            <p>
+                                Developing professional experience
+                                as a massage therapist.
+                            </p>
+
+                            <span class="timeline-item__date">
+                                EXPERIENCE
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="timeline-item" data-reveal>
+
+                        <div class="timeline-item__marker">
+                            03
+                        </div>
+
+                        <div class="timeline-item__content">
+
+                            <span class="timeline-item__category">
+                                PERSONAL DEVELOPMENT
+                            </span>
+
+                            <h3>Continuous Learning</h3>
+
+                            <p>
+                                Exploring new knowledge,
+                                creative skills, and technology.
+                            </p>
+
+                            <span class="timeline-item__date">
+                                ONGOING
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             SECTION 07: CONTACT
+        ===================================== -->
+        <section class="contact section" id="contact">
+
+            <div class="container">
+
+                <div class="contact__panel" data-reveal>
+
+                    <span class="section-label">
+                        06 / CONTACT
+                    </span>
+
+                    <h2 class="contact__title">
+                        Let's create<br>
+                        <span class="accent">possibilities.</span>
+                    </h2>
+
+                    <p class="contact__description">
+                        Have an idea, a project, or simply want
+                        to connect? Feel free to reach out.
+                    </p>
+
+
+                    <!-- EMAIL BUTTON -->
+                    <a
+                        href="mailto:muazalgifhari72@gmail.com"
+                        class="button button--primary"
+                    >
+                        Send Me an Email
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+
+                    <!-- CONTACT SOCIAL LINKS -->
+                    <div class="contact__links">
+
+                        <a
+                            href="https://www.instagram.com/muadz_algifhari?lqvp=MWY2dHlxMGNucmlsbg=="
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Instagram
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                        <a
+                            href="https://www.facebook.com/share/1ACBSQMfky/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Facebook
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                        <a href="mailto:muazalgifhari72@gmail.com">
+                            Email
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer__content">
+
+                <a href="#home" class="brand brand--footer">
+                    <span class="brand__symbol">M</span>
+                    <span class="brand__name">
+                        MU'ADZ<span class="accent">.</span>
+                    </span>
+                </a>
+
+
+                <p class="footer__tagline">
+                    Exploring ideas, building possibilities.
+                </p>
+
+
+                <p class="footer__copyright">
+                    © <span id="current-year">2026</span>
+                    Mu'adz Al-Ghifari.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+    <a
+        href="#home"
+        class="back-to-top"
+        id="back-to-top"
+        aria-label="Kembali ke atas"
+    >
+        ↑
+    </a>
+
+
+    <!-- NO JAVASCRIPT MESSAGE -->
+    <noscript>
+        <p class="noscript-message">
+            Website ini membutuhkan JavaScript
+            untuk menjalankan beberapa fitur interaktif.
+        </p>
+    </noscript>
+
+
+</body>
+</html>
